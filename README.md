@@ -26,7 +26,7 @@ I build, scale, and own the backend systems that products run on. I work primari
 
 ### Find me
 Senior Backend Engineer | Python | Django FastAPI | AI/LLM Integration
-- 🌍 Website: [souravkohli.com](https://souravkohli.com?custom_utm_source=github)
+- 🌍 Website: [souravkohli.com](https://souravkohli.com)
 - 💼 LinkedIn: [Sourav Kohli | Senior Backend Engineer](https://www.linkedin.com/in/sourav-kohli-161b06316)
 - 🟢 Upwork: [Sourav Kohli | Upwork Top Rated Plus](https://www.upwork.com/freelancers/~01e421f90ffe561172)
 - 📫 Email: contact@souravkohli.com
