@@ -7,7 +7,7 @@ I build, scale, and own the backend systems that products run on. I work primari
 - 🔧 Backend architecture & REST APIs from scratch
 - 🤖 AI / LLM integration — OpenAI, prompt engineering, transcription, RLHF/eval workflows
 - �piece️ Scaling & rescuing existing codebases and getting them reliably into production
-- 💼 Top Rated Plus on Upwork · 6,200+ hours · 100% Job Success Score
+- 💼 Top Rated Plus on Upwork · 6,500+ hours · 100% Job Success Score
 - 🌐 Open to backend & AI-integration work — long-term engagements preferred
 
 ### Tech I work with
